@@ -31,8 +31,8 @@ int main(void)
     for (c = 0; c < COLS; c++) {
         printf(" %d", col_sum[c]);
     }
-    printf("\n");
-
+    printf("\n");    
+ 
     printf("sum: %d\n", total);
 
     return 0;   

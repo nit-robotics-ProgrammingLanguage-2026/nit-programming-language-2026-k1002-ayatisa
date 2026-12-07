@@ -35,5 +35,5 @@ int main(void)
 
     printf("sum: %d\n", total);
 
-    return 0;
+    return 0;   
 }
